@@ -1,0 +1,69 @@
+{% comment %} Contact page {% endcomment %}
+
+<section class="collection-hero">
+  <div class="wrap">
+    <div class="breadcrumbs" style="margin-bottom: 24px;">
+      <a href="/">Home</a>
+      <span>/</span>
+      <span>Contact</span>
+    </div>
+    <h1>Get in Touch</h1>
+    <p class="muted">Have questions? We'd love to hear from you.</p>
+  </div>
+</section>
+
+<section class="wrap">
+  <div style="max-width: 600px; margin: 0 auto;">
+    <div style="background: var(--card-bg); border: 1px solid rgba(255,255,255,0.04); border-radius: 12px; padding: 48px;">
+      <form method="post" action="/contact">
+        <div style="margin-bottom: 24px;">
+          <label for="name" style="display: block; margin-bottom: 8px; font-weight: 600; font-size: 13px; text-transform: uppercase;">Name</label>
+          <input
+            type="text"
+            id="name"
+            name="contact[name]"
+            required
+            style="width: 100%; padding: 10px 16px; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); border-radius: 6px; color: white; font-family: inherit; font-size: 14px;"
+          >
+        </div>
+
+        <div style="margin-bottom: 24px;">
+          <label for="email" style="display: block; margin-bottom: 8px; font-weight: 600; font-size: 13px; text-transform: uppercase;">Email</label>
+          <input
+            type="email"
+            id="email"
+            name="contact[email]"
+            required
+            style="width: 100%; padding: 10px 16px; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); border-radius: 6px; color: white; font-family: inherit; font-size: 14px;"
+          >
+        </div>
+
+        <div style="margin-bottom: 24px;">
+          <label for="message" style="display: block; margin-bottom: 8px; font-weight: 600; font-size: 13px; text-transform: uppercase;">Message</label>
+          <textarea
+            id="message"
+            name="contact[body]"
+            required
+            rows="6"
+            style="width: 100%; padding: 10px 16px; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); border-radius: 6px; color: white; font-family: inherit; font-size: 14px; resize: vertical;"
+          ></textarea>
+        </div>
+
+        <button type="submit" class="btn" style="width: 100%;">Send Message</button>
+      </form>
+    </div>
+
+    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 48px;">
+      <div style="background: var(--card-bg); border: 1px solid rgba(255,255,255,0.04); border-radius: 12px; padding: 24px;">
+        <h3 style="margin-top: 0; color: var(--gold);">Email</h3>
+        <p style="color: var(--muted); margin: 0;">
+          <a href="mailto:hello@iyvix.com" style="color: var(--gold); text-decoration: none;">hello@iyvix.com</a>
+        </p>
+      </div>
+      <div style="background: var(--card-bg); border: 1px solid rgba(255,255,255,0.04); border-radius: 12px; padding: 24px;">
+        <h3 style="margin-top: 0; color: var(--gold);">Hours</h3>
+        <p style="color: var(--muted); margin: 0;">Mon - Fri: 9am - 6pm<br>Sat - Sun: Closed</p>
+      </div>
+    </div>
+  </div>
+</section>

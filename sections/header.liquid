@@ -1,0 +1,35 @@
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/">IYV<span>IX</span></a>
+    <nav class="site-nav">
+      {% if settings.nav_link_1 %}
+        <a href="{{ settings.nav_link_1_url }}">{{ settings.nav_link_1 }}</a>
+      {% endif %}
+      {% if settings.nav_link_2 %}
+        <a href="{{ settings.nav_link_2_url }}">{{ settings.nav_link_2 }}</a>
+      {% endif %}
+      {% if settings.nav_link_3 %}
+        <a href="{{ settings.nav_link_3_url }}">{{ settings.nav_link_3 }}</a>
+      {% endif %}
+      {% if settings.nav_link_4 %}
+        <a href="{{ settings.nav_link_4_url }}">{{ settings.nav_link_4 }}</a>
+      {% endif %}
+    </nav>
+    <div class="nav-actions">
+      <a href="/cart" class="cart">
+        Cart
+        {% if cart.item_count > 0 %}
+          <span class="cart-count">({{ cart.item_count }})</span>
+        {% endif %}
+      </a>
+    </div>
+  </div>
+</header>
+
+{% schema %}
+{
+  "name": "Header",
+  "settings": []
+}
+{% endschema %}
+

@@ -1,0 +1,29 @@
+name = "IYVIX"
+description = "A modern luxury theme with dark aesthetic and gold accents, perfect for curated marketplaces"
+version = "1.0.0"
+author = "IYVIX"
+
+[theme]
+category = "luxury"
+compatibility = ">=4.0"
+
+[structure]
+responsive = true
+dynamic_sections = true
+customizable_colors = true
+customizable_nav = true
+
+[colors]
+primary = "#c9a84c"
+background = "#0a0a0b"
+text = "#ffffff"
+accent = "#c9a84c"
+
+[features]
+search = true
+product_variants = true
+cart_counter = true
+newsletter = true
+breadcrumbs = true
+pagination = true
+social_links = true

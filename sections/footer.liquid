@@ -1,0 +1,38 @@
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div>
+      <div class="brand">IYV<span>IX</span></div>
+      <p style="font-size: 13px; margin-top: 8px;">Premium curated goods</p>
+    </div>
+    <div class="links">
+      <h4 style="margin: 0 0 12px 0; font-size: 13px; font-weight: 600; text-transform: uppercase;">Info</h4>
+      <a href="{{ settings.footer_about_link }}">About</a>
+      <a href="{{ settings.footer_contact_link }}">Contact</a>
+    </div>
+    {% if settings.social_facebook or settings.social_instagram or settings.social_twitter %}
+      <div class="social">
+        <h4 style="margin: 0 0 12px 0; font-size: 13px; font-weight: 600; text-transform: uppercase;">Follow</h4>
+        {% if settings.social_facebook %}
+          <a href="{{ settings.social_facebook }}" target="_blank">Facebook</a>
+        {% endif %}
+        {% if settings.social_instagram %}
+          <a href="{{ settings.social_instagram }}" target="_blank">Instagram</a>
+        {% endif %}
+        {% if settings.social_twitter %}
+          <a href="{{ settings.social_twitter }}" target="_blank">Twitter</a>
+        {% endif %}
+      </div>
+    {% endif %}
+  </div>
+  <div class="wrap">
+    <div class="copyright">© {{ 'now' | date: '%Y' }} {{ shop.name }}. All rights reserved.</div>
+  </div>
+</footer>
+
+{% schema %}
+{
+  "name": "Footer",
+  "settings": []
+}
+{% endschema %}
+

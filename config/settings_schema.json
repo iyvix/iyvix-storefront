@@ -1,0 +1,120 @@
+[
+  {
+    "name": "Theme",
+    "settings": [
+      {
+        "type": "text",
+        "id": "store_name",
+        "label": "Store name",
+        "default": "IYVIX"
+      },
+      {
+        "type": "color",
+        "id": "primary_color",
+        "label": "Primary color",
+        "default": "#c9a84c"
+      },
+      {
+        "type": "color",
+        "id": "background_color",
+        "label": "Background color",
+        "default": "#0a0a0b"
+      },
+      {
+        "type": "color",
+        "id": "text_color",
+        "label": "Text color",
+        "default": "#ffffff"
+      }
+    ]
+  },
+  {
+    "name": "Navigation",
+    "settings": [
+      {
+        "type": "text",
+        "id": "nav_link_1",
+        "label": "Navigation link 1 text",
+        "default": "Catalog",
+        "placeholder": "Link text"
+      },
+      {
+        "type": "text",
+        "id": "nav_link_1_url",
+        "label": "Navigation link 1 URL",
+        "default": "/collections/all"
+      },
+      {
+        "type": "text",
+        "id": "nav_link_2",
+        "label": "Navigation link 2 text",
+        "default": "Books"
+      },
+      {
+        "type": "text",
+        "id": "nav_link_2_url",
+        "label": "Navigation link 2 URL",
+        "default": "/collections/books"
+      },
+      {
+        "type": "text",
+        "id": "nav_link_3",
+        "label": "Navigation link 3 text",
+        "default": "Kitchen"
+      },
+      {
+        "type": "text",
+        "id": "nav_link_3_url",
+        "label": "Navigation link 3 URL",
+        "default": "/collections/kitchen"
+      },
+      {
+        "type": "text",
+        "id": "nav_link_4",
+        "label": "Navigation link 4 text",
+        "default": "Fashion"
+      },
+      {
+        "type": "text",
+        "id": "nav_link_4_url",
+        "label": "Navigation link 4 URL",
+        "default": "/collections/fashion"
+      }
+    ]
+  },
+  {
+    "name": "Footer",
+    "settings": [
+      {
+        "type": "text",
+        "id": "footer_about_link",
+        "label": "About page URL",
+        "default": "/pages/about"
+      },
+      {
+        "type": "text",
+        "id": "footer_contact_link",
+        "label": "Contact page URL",
+        "default": "/pages/contact"
+      },
+      {
+        "type": "text",
+        "id": "social_facebook",
+        "label": "Facebook URL",
+        "placeholder": "https://facebook.com/yourpage"
+      },
+      {
+        "type": "text",
+        "id": "social_instagram",
+        "label": "Instagram URL",
+        "placeholder": "https://instagram.com/yourpage"
+      },
+      {
+        "type": "text",
+        "id": "social_twitter",
+        "label": "Twitter URL",
+        "placeholder": "https://twitter.com/yourpage"
+      }
+    ]
+  }
+]

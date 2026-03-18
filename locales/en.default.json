@@ -1,0 +1,56 @@
+{
+  "general": {
+    "search": "Search",
+    "cart": "Cart",
+    "menu": "Menu",
+    "close": "Close",
+    "404": "Page not found",
+    "continue_shopping": "Continue shopping",
+    "currency": "USD"
+  },
+  "product": {
+    "title": "Product",
+    "price": "Price",
+    "add_to_cart": "Add to cart",
+    "unavailable": "Out of stock",
+    "select_option": "Select Option",
+    "quantity": "Quantity",
+    "sku": "SKU",
+    "shipping": "Shipping",
+    "reviews": "Reviews"
+  },
+  "collection": {
+    "title": "Collection",
+    "empty": "No products found",
+    "view_all": "View all",
+    "filter": "Filter",
+    "sort": "Sort"
+  },
+  "cart": {
+    "title": "Shopping Cart",
+    "empty": "Your cart is empty",
+    "continue_shopping": "Continue shopping",
+    "checkout": "Checkout",
+    "subtotal": "Subtotal",
+    "tax": "Tax",
+    "shipping": "Shipping",
+    "total": "Total",
+    "update": "Update",
+    "remove": "Remove"
+  },
+  "footer": {
+    "about": "About",
+    "contact": "Contact",
+    "follow": "Follow",
+    "copyright": "All rights reserved"
+  },
+  "newsletter": {
+    "heading": "Subscribe to our newsletter",
+    "description": "Get the latest updates about new products, sales, and exclusive offers.",
+    "placeholder": "your@email.com",
+    "subscribe": "Subscribe",
+    "success": "Thank you for subscribing!",
+    "error": "Please try again"
+  }
+}
+

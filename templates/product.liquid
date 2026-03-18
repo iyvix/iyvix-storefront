@@ -1,0 +1,67 @@
+{% comment %} Product page {% endcomment %}
+
+<section class="wrap">
+  <div class="breadcrumbs" style="margin-bottom: 32px;">
+    <a href="/">Home</a>
+    <span>/</span>
+    <a href="{{ product.collection.url }}">{{ product.collection.title }}</a>
+    <span>/</span>
+    <span>{{ product.title }}</span>
+  </div>
+</section>
+
+<section class="product-page wrap">
+  <div class="media">
+    {% if product.images.size > 0 %}
+      <img src="{{ product.featured_image | img_url: 'master' }}" alt="{{ product.title }}">
+      {% if product.images.size > 1 %}
+        <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-top: 16px;">
+          {% for image in product.images limit: 4 %}
+            <img src="{{ image | img_url: '200x200' }}" alt="{{ product.title }}" style="cursor: pointer; border-radius: 8px; border: 1px solid rgba(255,255,255,0.1);">
+          {% endfor %}
+        </div>
+      {% endif %}
+    {% else %}
+      <div class="placeholder" style="height: 400px;">📦</div>
+    {% endif %}
+  </div>
+  <div class="meta">
+    <h1>{{ product.title }}</h1>
+    <div class="price">{{ product.price | money }}</div>
+    {% if product.description %}
+      <div class="desc">{{ product.description | newline_to_br }}</div>
+    {% endif %}
+
+    <form method="post" action="/cart/add" style="margin-top: 32px;">
+      {% if product.variants.size > 1 %}
+        <div style="margin-bottom: 16px;">
+          <label for="variant-select" style="display: block; margin-bottom: 8px; font-weight: 600; font-size: 13px; text-transform: uppercase;">Select Option</label>
+          <select id="variant-select" name="id" style="width: 100%; padding: 10px; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); border-radius: 6px; color: white; font-family: inherit;">
+            {% for variant in product.variants %}
+              <option value="{{ variant.id }}">{{ variant.title }}{% if variant.price != product.price %} - {{ variant.price | money }}{% endif %}</option>
+            {% endfor %}
+          </select>
+        </div>
+      {% else %}
+        <input type="hidden" name="id" value="{{ product.variants.first.id }}">
+      {% endif %}
+
+      {% if product.available %}
+        <button class="btn" type="submit">Add to cart</button>
+      {% else %}
+        <button class="btn" type="button" disabled style="opacity: 0.5; cursor: not-allowed;">Out of stock</button>
+      {% endif %}
+    </form>
+
+    {% if product.tags.size > 0 %}
+      <div style="margin-top: 32px; padding-top: 32px; border-top: 1px solid rgba(255,255,255,0.04);">
+        <p style="color: var(--muted); font-size: 13px; margin: 0 0 8px 0; text-transform: uppercase;">Tags</p>
+        <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+          {% for tag in product.tags %}
+            <span style="background: rgba(201,168,76,0.1); padding: 4px 10px; border-radius: 4px; font-size: 12px;">{{ tag }}</span>
+          {% endfor %}
+        </div>
+      </div>
+    {% endif %}
+  </div>
+</section>

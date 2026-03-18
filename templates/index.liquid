@@ -1,0 +1,19 @@
+{% comment %} Home template rendering featured products section and collections {% endcomment %}
+
+{% section 'featured-products' %}
+
+<section class="catalogue-preview">
+  <div class="wrap">
+    <h2>Explore Collections</h2>
+    <div class="collections-grid">
+      {% for collection in collections | slice: 0,6 %}
+        <a class="collection-card" href="{{ collection.url }}">
+          <h3>{{ collection.title }}</h3>
+          <p class="muted">{{ collection.products_count }} products</p>
+        </a>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+{% section 'newsletter' %}
